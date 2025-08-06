@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CML Trading Academy - Professional Trading Education</title>
+  <style>
+    :root {
+      --primary: #2ecc71;  /* Green */
+      --primary-dark: #27ae60;
+      --secondary: #2c3e50;  /* Dark Blue */
+      --accent: #e74c3c;  /* Red */
+      --light: #ffffff;  /* White */
+      --dark: #333333;  /* Dark Gray */
+      --gray: #95a5a6;  /* Medium Gray */
+      --light-gray: #ecf0f1;  /* Light Gray */
+    }
+
+    /* (Keep all previous CSS styles the same until .duration-options) */
+
+    .duration-options {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .duration-option {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+    }
+
+    .duration-option:hover {
+      border-color: var(--primary);
+    }
+
+    .duration-option.selected {
+      border-color: var(--primary);
+      background: rgba(46, 204, 113, 0.1);
+    }
+
+    .duration-option .best-value {
+      position: absolute;
+      top: -8px;
+      right: 10px;
+      background: var(--accent);
+      color: white;
+      font-size: 10px;
+      padding: 2px 6px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+
+    /* (Keep all remaining CSS styles the same) */
+  </style>
+</head>
+<body>
+  <!-- (Keep preloader animation the same) -->
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="container">
+      <section class="apply-section">
+        <h2 class="section-title">Begin Your Trading Journey</h2>
+        
+        <div class="option-selector">
+          <div class="option-tab active" data-option="course">Courses</div>
+          <div class="option-tab" data-option="premium">Premium Mentorship</div>
+        </div>
+        
+        <form id="applyForm">
+          <!-- Common Fields -->
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="john@example.com" required>
+          </div>
+
+          <!-- Course Selection -->
+          <div class="option-content active" id="course-content">
+            <div class="form-group">
+              <label for="course-level">Course Level</label>
+              <select id="course-level" required>
+                <option value="">Select your course...</option>
+                <option value="beginner">Beginner Course - $499</option>
+                <option value="intermediate">Intermediate Course - $899</option>
+                <option value="advanced">Advanced Course - $1,499</option>
+                <option value="master">Master Course - $1,999</option>
+                <option value="full">Complete Bundle - $2,999</option>
+              </select>
+              <p style="font-size: 12px; color: var(--gray); margin-top: 5px;">
+                * Comprehensive self-paced learning with lifetime access
+              </p>
+            </div>
+          </div>
+
+          <!-- Premium Mentorship -->
+          <div class="option-content" id="premium-content">
+            <div class="form-group">
+              <label>Mentorship Duration</label>
+              <div class="duration-options">
+                <div class="duration-option">
+                  <input type="radio" id="2weeks" name="duration" value="2weeks">
+                  <label for="2weeks">
+                    2 Weeks Mentorship
+                    <div class="price">$299</div>
+                  </label>
+                </div>
+                <div class="duration-option">
+                  <input type="radio" id="1month" name="duration" value="1month">
+                  <label for="1month">
+                    1 Month Mentorship
+                    <div class="price">$499</div>
+                  </label>
+                </div>
+                <div class="duration-option selected">
+                  <input type="radio" id="3months" name="duration" value="3months" checked>
+                  <label for="3months">
+                    3 Months Mentorship
+                    <div class="price">$1,199</div>
+                    <div class="best-value">BEST VALUE</div>
+                  </label>
+                </div>
+                <div class="duration-option">
+                  <input type="radio" id="6months" name="duration" value="6months">
+                  <label for="6months">
+                    6 Months Mentorship
+                    <div class="price">$1,999</div>
+                  </label>
+                </div>
+              </div>
+              <p style="font-size: 12px; color: var(--gray); margin-top: 5px;">
+                * Personalized 1-on-1 coaching and market analysis
+              </p>
+            </div>
+          </div>
+
+          <!-- (Keep the rest of the form the same) -->
+        </form>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2025 CML Trading Academy. All rights reserved.
+    </footer>
+  </div>
+
+  <!-- (Keep all JavaScript the same) -->
+</body>
+</html>
